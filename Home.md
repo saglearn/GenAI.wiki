@@ -17,6 +17,20 @@ Welcome to the GenAI wiki!
 
 ![Screenshot 2024-12-02 at 11 31 11 AM](https://github.com/user-attachments/assets/ff27ba23-b1eb-4699-bf02-f5fc2d7ae6f1)
 
+**Examples**:
+
+![Screenshot 2024-12-02 at 11 34 09 AM](https://github.com/user-attachments/assets/922bf2b5-171c-46ad-adac-ecddafcd42cb)
+
+![Screenshot 2024-12-02 at 11 35 42 AM](https://github.com/user-attachments/assets/ab1525ff-a4cd-47f3-beb0-272be2acfd63)
+![Screenshot 2024-12-02 at 11 36 24 AM](https://github.com/user-attachments/assets/2c08ecee-62ab-42d2-b6a4-ac4a070bf912)
+
+![Screenshot 2024-12-02 at 11 39 46 AM](https://github.com/user-attachments/assets/ee440ef6-cbc1-46fd-ac35-5563863607ec)
+
+
+![Screenshot 2024-12-02 at 11 41 48 AM](https://github.com/user-attachments/assets/b1687824-dbf7-44f3-964a-1c1fbcdbed72)
+
+![Screenshot 2024-12-02 at 11 42 54 AM](https://github.com/user-attachments/assets/771f853a-0f1e-4654-b31d-d55fcadf8e5d)
+
 
 
 
