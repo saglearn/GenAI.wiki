@@ -34,30 +34,30 @@ Welcome to the GenAI wiki!
 
 ## **app.py**
 
-from dotenv import load_dotenv
-load_dotenv()
+`from dotenv import load_dotenv`
+`load_dotenv()`
 
-import streamlit as st
-import os
-import google.generative as genai
+`import streamlit as st`
+`import os`
+`import google.generative as genai`
 
-genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
+`genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))`
 
-model=genai.GenerativeModel("gemini-pro")
+`model=genai.GenerativeModel("gemini-pro")`
 
 
-def get_gemini_response(question):
+`def get_gemini_response(question):`
 
-  response=model.generate_content(question)
+  `response=model.generate_content(question)`
 
-  return response.text
+  `return response.text`
 
-#app
+`#app`
 
-st.set_page_config(page_title="Q&A Demo")
+`st.set_page_config(page_title="Q&A Demo")`
 
-st.header("Gemini LLM Application")
+`st.header("Gemini LLM Application")`
 
-input=st.text_output("Input: ", key="input")
+`input=st.text_output("Input: ", key="input")`
 
  
